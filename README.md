@@ -4,6 +4,9 @@
 >
 > Adapted from [molyanov-ai-dev](https://github.com/pavel-molyanov/molyanov-ai-dev) (MIT © Pavel Molyanov) with Hermes-specific design.
 
+![Hermes AI-Dev Framework](banner.png)
+
+
 A practical, intent-driven methodology for building software with Hermes Agent. It combines
 proportional planning (user-spec), durable project knowledge, focused execution skills, and
 evidence-gated review — without forcing every task through the same heavyweight pipeline.
