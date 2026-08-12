@@ -1,5 +1,7 @@
 # Hermes AI-Dev Framework
 
+[![skills.sh](https://skills.sh/badge/antonbru/hermes-ai-dev)](https://skills.sh/antonbru/hermes-ai-dev)
+
 > AI-First методология разработки для [Hermes Agent](https://github.com/nousresearch/hermes-agent): **user-spec планирование → evidence-gated ревью → пропорциональное выполнение**.
 >
 > Адаптация [molyanov-ai-dev](https://github.com/pavel-molyanov/molyanov-ai-dev) (MIT © Павел Молянов) с учётом особенностей Hermes.
@@ -31,11 +33,27 @@
 
 ## Установка
 
+### Через Skills Hub Hermes (рекомендуется)
+
+```bash
+hermes skills tap add antonbru/hermes-ai-dev
+hermes skills search user-spec-planning   # найти наши скиллы
+hermes skills install user-spec-planning  # установить скилл
+```
+
+### Через git clone
+
 ```bash
 git clone https://github.com/antonbru/hermes-ai-dev.git
 cd hermes-ai-dev
 bash scripts/install.sh
 # Копирует skills/ в ~/.hermes/skills/ (личные скиллы Hermes)
+```
+
+### Через skills.sh (Vercel, работает для любого агента)
+
+```bash
+npx skills add antonbru/hermes-ai-dev
 ```
 
 Или скопировать один скилл вручную:

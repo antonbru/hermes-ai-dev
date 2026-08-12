@@ -1,0 +1,28 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Planning",
+      "description": "Plan features with the user before writing code.",
+      "skills": [
+        "user-spec-planning"
+      ]
+    },
+    {
+      "title": "Execution",
+      "description": "Choose the smallest path that fits the task.",
+      "skills": [
+        "proportional-execution",
+        "evidence-gated-review"
+      ]
+    },
+    {
+      "title": "Project Knowledge",
+      "description": "Durable facts about the project.",
+      "skills": [
+        "project-knowledge"
+      ]
+    }
+  ]
+}

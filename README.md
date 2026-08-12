@@ -1,5 +1,7 @@
 # Hermes AI-Dev Framework
 
+[![skills.sh](https://skills.sh/badge/antonbru/hermes-ai-dev)](https://skills.sh/antonbru/hermes-ai-dev)
+
 > AI-First development methodology for [Hermes Agent](https://github.com/nousresearch/hermes-agent): **user-spec planning → evidence-gated review → proportional execution**.
 >
 > Adapted from [molyanov-ai-dev](https://github.com/pavel-molyanov/molyanov-ai-dev) (MIT © Pavel Molyanov) with Hermes-specific design.
@@ -32,11 +34,27 @@ and proportional**:
 
 ## Install
 
+### Via Hermes Skills Hub (recommended)
+
+```bash
+hermes skills tap add antonbru/hermes-ai-dev
+hermes skills search user-spec-planning   # find our skills
+hermes skills install user-spec-planning  # install one skill
+```
+
+### Via git clone
+
 ```bash
 git clone https://github.com/antonbru/hermes-ai-dev.git
 cd hermes-ai-dev
 bash scripts/install.sh
 # Copies skills/ into ~/.hermes/skills/ (Hermes user-local skills)
+```
+
+### Via skills.sh (Vercel, works for any agent)
+
+```bash
+npx skills add antonbru/hermes-ai-dev
 ```
 
 Or copy a single skill manually:
