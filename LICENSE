@@ -1,6 +1,12 @@
 MIT License
 
-Copyright (c) 2026 Anton Belitskiy
+Copyright (c) 2026 Anton Belitsky
+
+Additional attribution:
+- This project is adapted from molyanov-ai-dev (https://github.com/pavel-molyanov/molyanov-ai-dev)
+- Copyright (c) 2024 Pavel Molyanov
+- Original licensed under MIT. The above copyright notice and permission notice
+  shall be included in all copies or substantial portions of the Software.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

@@ -1,0 +1,9 @@
+# Interview log: [feature name]
+# Каждый вопрос и ответ дословно, после каждого ответа пользователя.
+questions:
+  - round: 1
+    question: "..."
+    answer: "..."
+  - round: 1
+    question: "..."
+    answer: "..."

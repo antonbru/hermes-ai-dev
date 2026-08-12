@@ -1,0 +1,32 @@
+---
+created: [DATE]
+status: draft
+type: feature
+---
+
+# User-spec: [feature name]
+
+> **Executor instruction.** Read project-knowledge router if present, then only the materials
+> it routes to. Read `decisions.md` if it exists. Work from the project root. Implement the
+> entire user-spec. Use the execution skills appropriate to the work.
+
+## What We Are Building
+[2-3 sentences]
+
+## Why
+[The problem being solved and the value created]
+
+## Expected Behavior
+1. The user does X.
+2. The system responds with Y.
+3. The user gets Z.
+
+## Acceptance Criteria
+- [ ] Criterion 1 — observable result
+- [ ] Criterion 2
+
+## Constraints
+[Technical and business constraints]
+
+## Risks
+- **Risk 1:** [what could go wrong]. **Mitigation:** [action].
